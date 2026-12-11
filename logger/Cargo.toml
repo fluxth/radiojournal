@@ -7,7 +7,7 @@ edition = "2024"
 radiojournal = { path = "../lib" }
 anyhow = "=1.0.105"
 async-trait = "=0.1.92"
-chrono = { version = "=0.4.45", features = ["serde"] }
+chrono = { version = "=0.4.46", features = ["serde"] }
 lambda_runtime = "=1.5.0"
 moka = { version = "=0.12.16", features = ["future"] }
 reqwest = { version = "=0.13.5", features = ["json", "query"] }
