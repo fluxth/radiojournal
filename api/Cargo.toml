@@ -6,7 +6,7 @@ edition = "2024"
 [dependencies]
 radiojournal = { path = "../lib" }
 axum = { version = "=0.8.9", features = ["macros"] }
-chrono = { version = "=0.4.45", features = ["serde"] }
+chrono = { version = "=0.4.46", features = ["serde"] }
 lambda_http = "=1.3.2"
 serde = { version = "=1.0.229", features = ["derive"] }
 tokio = { version = "=1.54.1", features = ["full"] }
