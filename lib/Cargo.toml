@@ -9,8 +9,8 @@ local = []
 [dependencies]
 anyhow = "=1.0.105"
 aws-config = "=1.14.0"
-aws-sdk-dynamodb = "=1.142.0"
-aws-smithy-runtime-api = "=1.22.2"
+aws-sdk-dynamodb = "=1.143.0"
+aws-smithy-runtime-api = "=1.23.0"
 chrono = { version = "=0.4.45", features = ["serde"] }
 serde = { version = "=1.0.229", features = ["derive"] }
 serde_dynamo = { version = "=4.3.0", features = ["aws-sdk-dynamodb+1"] }
