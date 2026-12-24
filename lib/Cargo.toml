@@ -14,7 +14,7 @@ aws-smithy-runtime-api = "=1.23.1"
 chrono = { version = "=0.4.46", features = ["serde"] }
 serde = { version = "=1.0.230", features = ["derive"] }
 serde_dynamo = { version = "=4.3.0", features = ["aws-sdk-dynamodb+1"] }
-thiserror = "=2.0.21"
+thiserror = "=2.0.24"
 tracing = "=0.1.45"
 ulid = { version = "=3.0.0", features = ["serde"] }
 utoipa = "=6.0.0"
