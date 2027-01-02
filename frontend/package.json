@@ -18,7 +18,7 @@
     "@sveltejs/vite-plugin-svelte": "7.3.1",
     "@tailwindcss/vite": "4.3.4",
     "@types/nprogress": "0.2.3",
-    "daisyui": "5.7.50",
+    "daisyui": "5.8.3",
     "eslint": "10.17.0",
     "eslint-plugin-svelte": "3.24.0",
     "globals": "17.14.0",
