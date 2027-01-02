@@ -5,7 +5,7 @@ edition = "2024"
 
 [dependencies]
 radiojournal = { path = "../lib" }
-anyhow = "=1.0.105"
+anyhow = "=1.0.106"
 async-trait = "=0.1.95"
 chrono = { version = "=0.4.46", features = ["serde"] }
 lambda_runtime = "=1.5.1"
